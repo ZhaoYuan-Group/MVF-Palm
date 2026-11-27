@@ -1,0 +1,102 @@
+{
+  "files": {
+    "pu_bagging/conservative_selector/__init__.py": {
+      "source": "before/pu-bagging/conservative_selector/__init__.py",
+      "source_sha256": "712fb13406187712b3416965221e69b3f356d388e320739c75f31630a3518a88",
+      "release_sha256": "56cd94b821ea845b1c91d1e9c02ab1bd58c81bc7f516bc4aae5e6900e1b80a7c",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation."
+      ]
+    },
+    "pu_bagging/conservative_selector/common.py": {
+      "source": "before/pu-bagging/conservative_selector/common.py",
+      "source_sha256": "332b8a52997a3760a7185b18b8f9b894c7d9251f6509c142c82c15bbd1219d04",
+      "release_sha256": "085d26af824761950b950f622a624bfaa5f71958b9bffdde6f233c6858a51921",
+      "changes": [
+        "Resolve dependencies exclusively from pu_bagging/_vendor; project data root is code/.",
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation."
+      ]
+    },
+    "pu_bagging/conservative_selector/models.py": {
+      "source": "before/pu-bagging/conservative_selector/models.py",
+      "source_sha256": "39e884e132c8d6906d5f61337ea04b4def4376c2d205cf4d6af6be62df7d1759",
+      "release_sha256": "991e81f9f6102956b60d6b62f0a9cd206016e130802ebd728c559d09fbc3587a",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation."
+      ]
+    },
+    "pu_bagging/conservative_selector/prepare.py": {
+      "source": "before/pu-bagging/conservative_selector/prepare.py",
+      "source_sha256": "2e77865ce2732f6975bb0885b03ff09d642375cbe9430e7e7566f3aed8ac775c",
+      "release_sha256": "fcb68afd3409e8e010b9d345157cbbf2dcf8aefa32953cf5b6c8316de5538ea7",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation.",
+        "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+      ]
+    },
+    "pu_bagging/conservative_selector/main.py": {
+      "source": "before/pu-bagging/conservative_selector/main.py",
+      "source_sha256": "48400b949249f3dfdcbdd8a8ed881ce4ab3df545615344f97666b1db2cefe4bd",
+      "release_sha256": "575c69015abf584f1d2e37da7e18749599e765a6db392d02c070d38c7be459cd",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation.",
+        "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+      ]
+    },
+    "pu_bagging/conservative_selector/self_test.py": {
+      "source": "before/pu-bagging/conservative_selector/self_test.py",
+      "source_sha256": "cedee5e139a3972a436e360ab3d7ae519275c091aa0f0aefd9983f01fd149028",
+      "release_sha256": "b56fbdf7711db0fb74e8936bb10787f2bc78908b3d005ed4eb1e87b7089846fb",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation.",
+        "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+      ]
+    },
+    "pu_bagging/conservative_selector/run_4gpu.sh": {
+      "source": "before/pu-bagging/conservative_selector/run_4gpu.sh",
+      "source_sha256": "fed101e4f71f1fe556ac580fd5765846e9ca1b89da592c90fd897eb75d850f8b",
+      "release_sha256": "c0c53c4e20a4ad71d9f8e67d79de853066ad3743b6f1459d83003c7168110612",
+      "changes": [
+        "Portable module/data paths; bundled PYTHONPATH; CCTBX interpreter defaults to python and is command-resolved. Scientific defaults unchanged.",
+        "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+      ]
+    },
+    "pu_bagging/conservative_selector/requirements.txt": {
+      "source": "before/pu-bagging/conservative_selector/requirements.txt",
+      "source_sha256": "6e4df81ec5d77e80ed86c810610dcd94e4b4d8338e8442b053b58012beab89f2",
+      "release_sha256": "a1694ceb3362edb011cf0da7b3e112f5b662a96f07c66ae27fe837704152468e",
+      "changes": [
+        "Cap scikit-learn below 1.10 to retain the original estimator API; no model parameters changed."
+      ]
+    },
+    "pu_bagging/_vendor/positive_only_pipeline/__init__.py": {
+      "source": "before/positive_only_pipeline/__init__.py",
+      "source_sha256": "96e5d020e752833c91e59b6e027f2cfa59651fb64f9c032437ea2235776e4c02",
+      "release_sha256": "56cd94b821ea845b1c91d1e9c02ab1bd58c81bc7f516bc4aae5e6900e1b80a7c",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation."
+      ]
+    },
+    "pu_bagging/_vendor/positive_only_pipeline/prepare_data.py": {
+      "source": "before/positive_only_pipeline/prepare_data.py",
+      "source_sha256": "cfd361606132c075102eed882f546834b4b71b06d9a8747c02a41673411eb035",
+      "release_sha256": "ee9af0608ccbf383811e7e2ab3e15e226de12896fc097fd5f0b3b6d3304390eb",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation."
+      ]
+    },
+    "pu_bagging/_vendor/positive_only_pipeline/feature_steps.py": {
+      "source": "before/positive_only_pipeline/feature_steps.py",
+      "source_sha256": "04cc8e9a13403c6723abcf7e157fd24b5b13911759b3aaa8406b309aabfc50e4",
+      "release_sha256": "ecbe765ea81026ed1c844f0c65db6ca58c4e5d368299ac665e0aa4cba764b9c0",
+      "changes": [
+        "Comments/docstrings removed; executable AST otherwise unchanged except documented path adaptation.",
+        "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+      ]
+    }
+  },
+  "shared_dependencies": {
+    "features/rsa_features.py": "a8546d295007972a9cb3a5d9f1dbce9a56f4ca21787c091849db7a9f66ff4eb9"
+  },
+  "layout_change": "Shared feature imports use features; no model configuration or selection logic changed."
+}

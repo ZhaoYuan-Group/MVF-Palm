@@ -1,0 +1,10 @@
+torch
+torch-geometric
+numpy
+pandas
+scipy
+scikit-learn
+biopython
+transformers
+tqdm
+matplotlib

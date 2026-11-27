@@ -1,0 +1,4 @@
+# Baseline SHA256 verification requires preserving the original file bytes.
+baseline/** -text
+pu_bagging/** -text
+*.sh text eol=lf

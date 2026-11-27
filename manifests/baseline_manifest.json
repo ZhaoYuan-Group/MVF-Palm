@@ -1,0 +1,111 @@
+{
+  "sequence/sequence_baseline/__init__.py": {
+    "source": "before/sequence/sequence_baseline/__init__.py",
+    "sha256": "f9b04d1583aaf34036120b69a39579cd626d60ec507d164543f7debdee659055",
+    "original_sha256": "f9b04d1583aaf34036120b69a39579cd626d60ec507d164543f7debdee659055"
+  },
+  "sequence/sequence_baseline/config.py": {
+    "source": "before/sequence/sequence_baseline/config.py",
+    "sha256": "8b76b57f5b98d0aa30efda4d733ada9eb22e3b7de00c0ad79274eeee3bf344af",
+    "original_sha256": "d87a085cbade27dc4ddb5cc3879fb12c139a8c45d63fc1a4d93831ee2aa08a2f"
+  },
+  "sequence/sequence_baseline/data.py": {
+    "source": "before/sequence/sequence_baseline/data.py",
+    "sha256": "354455049ba9b39b534b27865a0be8c52025fd42828165d5cc6268d1a9a27f4b",
+    "original_sha256": "354455049ba9b39b534b27865a0be8c52025fd42828165d5cc6268d1a9a27f4b"
+  },
+  "sequence/sequence_baseline/main.py": {
+    "source": "before/sequence/sequence_baseline/main.py",
+    "sha256": "c1154bbad31204ebebe99028dcf27919ae94a12190ac2f1d8433d6d05e75216d",
+    "original_sha256": "c1154bbad31204ebebe99028dcf27919ae94a12190ac2f1d8433d6d05e75216d"
+  },
+  "sequence/sequence_baseline/model.py": {
+    "source": "before/sequence/sequence_baseline/model.py",
+    "sha256": "7e4d9fe0e5d2552095fd40f5cb6743a88478c363ebe1621c20c77a1654d2f177",
+    "original_sha256": "0bb43398809803711e3c3dca273249489d2dcf7dc546313a9d5273777762e3f8"
+  },
+  "sequence/sequence_baseline/train.py": {
+    "source": "before/sequence/sequence_baseline/train.py",
+    "sha256": "25365d1d7ca2e524880b421fc37692282501284678151ae9075d26c8e6d13208",
+    "original_sha256": "25365d1d7ca2e524880b421fc37692282501284678151ae9075d26c8e6d13208"
+  },
+  "sequence/sequence_baseline/utils.py": {
+    "source": "before/sequence/sequence_baseline/utils.py",
+    "sha256": "ee94ddcc8c521af610856786556252d912432d8ad9055fbdb49598dfc5fba2ab",
+    "original_sha256": "ee94ddcc8c521af610856786556252d912432d8ad9055fbdb49598dfc5fba2ab"
+  },
+  "structure/structure_only/__init__.py": {
+    "source": "before/structure/structure_only/__init__.py",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "original_sha256": "506b34da29033c697f48daec96ddbee6be8ded953990c64129b40559375eff84"
+  },
+  "structure/structure_only/config.py": {
+    "source": "before/structure/structure_only/config.py",
+    "sha256": "939781cfedc35eec0cb6a7f59cedf811d7d235d4fb8067dcd2fd13254828df0f",
+    "original_sha256": "bd16b0d4f39bc109b7e1690dbf75e7aca28a54d0b00b7197a99109a111cefb78",
+    "changes": [
+      "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+    ]
+  },
+  "structure/structure_only/data.py": {
+    "source": "before/structure/structure_only/data.py",
+    "sha256": "9bc98c04df48c10067c265d6848b2813310f819fb50bb58258753117c1c56e34",
+    "original_sha256": "dc009be7b3abae6dd57136cdb7c190548c2ad20513537f9b786816b6e1dc8c29",
+    "changes": [
+      "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+    ]
+  },
+  "structure/structure_only/main.py": {
+    "source": "before/structure/structure_only/main.py",
+    "sha256": "c758efdc0606922199b76d89668d12ef9b71358c8b2efd28aaac1259b4d262c6",
+    "original_sha256": "a1ba29239aa337dc383f9b536c8d83ad01c9c6fe2ce6132d4954ec9377680729"
+  },
+  "structure/structure_only/model.py": {
+    "source": "before/structure/structure_only/model.py",
+    "sha256": "0ded359da1c15e766ff74e360de04dcd0bf79a15c561390f71a77eda03b7b60e",
+    "original_sha256": "12dbed215d935f28ba71b322002ea9642856bca588730b315e825d68c3fbe7ff",
+    "changes": [
+      "Replace absolute accessibility features with validated Tien2013 RSA; invalidate legacy caches."
+    ]
+  },
+  "structure/structure_only/train.py": {
+    "source": "before/structure/structure_only/train.py",
+    "sha256": "71096a58b359f97aae8abda45f71dcb69feb5587788fe2098996c17a14426031",
+    "original_sha256": "71096a58b359f97aae8abda45f71dcb69feb5587788fe2098996c17a14426031"
+  },
+  "structure/structure_only/utils.py": {
+    "source": "before/structure/structure_only/utils.py",
+    "sha256": "3930f5aeb485e05121935953455901713ae8bd4ee4fe02fd47bbdcbddff56f94",
+    "original_sha256": "3930f5aeb485e05121935953455901713ae8bd4ee4fe02fd47bbdcbddff56f94"
+  },
+  "multiview/__init__.py": {
+    "source": "before/multiview/__init__.py",
+    "sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+    "original_sha256": "d0de476a185c3ccef63962334675ecd7a93dfc5d808a2a7008a4924a3f862d6a"
+  },
+  "multiview/config.py": {
+    "source": "before/multiview/config.py",
+    "sha256": "dc51df4c550e32b3979726c7137c3259af8670a07159c17d5bcad34533ab6146",
+    "original_sha256": "0fb1fb4ad090389f7cfc3ba819ef994a28d61a4d0a1674193dd6c24ba49d943a"
+  },
+  "multiview/data.py": {
+    "source": "before/multiview/data.py",
+    "sha256": "ad8af0ee408b2d7cc483d1ce495c1835e563f890c53123dfe75c4ebee147932b",
+    "original_sha256": "ad8af0ee408b2d7cc483d1ce495c1835e563f890c53123dfe75c4ebee147932b"
+  },
+  "multiview/main.py": {
+    "source": "before/multiview/main.py",
+    "sha256": "d0433bb857e80cdb611f07093288f242f60857b0f00a89eae322d084c07ae558",
+    "original_sha256": "8bfc79c2ed5e3ee2e09e896344e725e97f71a35945847bc12eef43186d8198c2"
+  },
+  "multiview/model.py": {
+    "source": "before/multiview/model.py",
+    "sha256": "d933a1fe0d742f8c7d0f89ccbc4cd7e432117195df02ce3b8362ab286cf61dc7",
+    "original_sha256": "60c860cae591bd5c5c8bb4fc809a9966238c71ad33ae1668185cf2a03a07527e"
+  },
+  "multiview/train.py": {
+    "source": "before/multiview/train.py",
+    "sha256": "dc317b077f2b53104d19da7a09ba633c64e045000d5b66830c0de46b10dbd444",
+    "original_sha256": "dc317b077f2b53104d19da7a09ba633c64e045000d5b66830c0de46b10dbd444"
+  }
+}

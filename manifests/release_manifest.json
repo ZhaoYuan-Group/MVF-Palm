@@ -1,0 +1,224 @@
+{
+  "method": "original_baselines_full_protein_esm2_centered31_v1",
+  "changes": {
+    "main.py": "Default project root changed to this standalone directory; no numerical configuration changed.",
+    "run_all.sh": "Default project root is script directory; GPU respects existing selection or defaults to 0; LF endings.",
+    "baseline_manifest.json": "Relative source labels; original_sha256 retains original hashes; sha256 verifies distributed files after comment/docstring removal.",
+    "README.md": "English installation, data, training, evaluation, and publication documentation.",
+    "python_sources": "Removed comments and docstrings; executable AST and numerical configurations verified unchanged. CLI module description is omitted after removing its docstring.",
+    "data/README.md": "English input schema and filename documentation.",
+    "requirements.txt": "Removed comments; dependency list unchanged.",
+    "rsa_features": "User-requested ACC to RSA change: Tien2013 residue-specific maxima, clip to [0,1]; shared conversion, explicit migration, new graph/PU cache versions. Accuracy metrics unchanged.",
+    "directory_layout": "Moved feature code to features/, utility scripts to scripts/, and integrity manifests to manifests/. Both README files remain at the root. Imports and references updated; training configuration unchanged.",
+    "graph_normalization": "Cache raw ECD/RSA; fit StandardScaler on training graph nodes within each fold and reuse for validation/test. Save fold statistics alongside checkpoints."
+  },
+  "files": {
+    "features/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/__init__.py",
+      "source_sha256": "53bc39504e12a70f1cc177f453ef7c80be0ca3e8e423a0e264a88662a92e7ef3",
+      "release_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "identical": false
+    },
+    "baseline/multiview/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/__init__.py",
+      "source_sha256": "d0de476a185c3ccef63962334675ecd7a93dfc5d808a2a7008a4924a3f862d6a",
+      "release_sha256": "75a11da44c802486bc6f65640aa48a730f0f684c5c07a42ba3cd1735eb3fb070",
+      "identical": false
+    },
+    "baseline/multiview/config.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/config.py",
+      "source_sha256": "0fb1fb4ad090389f7cfc3ba819ef994a28d61a4d0a1674193dd6c24ba49d943a",
+      "release_sha256": "dc51df4c550e32b3979726c7137c3259af8670a07159c17d5bcad34533ab6146",
+      "identical": false
+    },
+    "baseline/multiview/data.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/data.py",
+      "source_sha256": "ad8af0ee408b2d7cc483d1ce495c1835e563f890c53123dfe75c4ebee147932b",
+      "release_sha256": "ad8af0ee408b2d7cc483d1ce495c1835e563f890c53123dfe75c4ebee147932b",
+      "identical": true
+    },
+    "baseline/multiview/main.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/main.py",
+      "source_sha256": "8bfc79c2ed5e3ee2e09e896344e725e97f71a35945847bc12eef43186d8198c2",
+      "release_sha256": "d0433bb857e80cdb611f07093288f242f60857b0f00a89eae322d084c07ae558",
+      "identical": false
+    },
+    "baseline/multiview/model.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/model.py",
+      "source_sha256": "60c860cae591bd5c5c8bb4fc809a9966238c71ad33ae1668185cf2a03a07527e",
+      "release_sha256": "d933a1fe0d742f8c7d0f89ccbc4cd7e432117195df02ce3b8362ab286cf61dc7",
+      "identical": false
+    },
+    "baseline/multiview/train.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/multiview/train.py",
+      "source_sha256": "dc317b077f2b53104d19da7a09ba633c64e045000d5b66830c0de46b10dbd444",
+      "release_sha256": "dc317b077f2b53104d19da7a09ba633c64e045000d5b66830c0de46b10dbd444",
+      "identical": true
+    },
+    "baseline/sequence/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    "baseline/sequence/sequence_baseline/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/__init__.py",
+      "source_sha256": "f9b04d1583aaf34036120b69a39579cd626d60ec507d164543f7debdee659055",
+      "release_sha256": "f9b04d1583aaf34036120b69a39579cd626d60ec507d164543f7debdee659055",
+      "identical": true
+    },
+    "baseline/sequence/sequence_baseline/config.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/config.py",
+      "source_sha256": "d87a085cbade27dc4ddb5cc3879fb12c139a8c45d63fc1a4d93831ee2aa08a2f",
+      "release_sha256": "8b76b57f5b98d0aa30efda4d733ada9eb22e3b7de00c0ad79274eeee3bf344af",
+      "identical": false
+    },
+    "baseline/sequence/sequence_baseline/data.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/data.py",
+      "source_sha256": "354455049ba9b39b534b27865a0be8c52025fd42828165d5cc6268d1a9a27f4b",
+      "release_sha256": "354455049ba9b39b534b27865a0be8c52025fd42828165d5cc6268d1a9a27f4b",
+      "identical": true
+    },
+    "baseline/sequence/sequence_baseline/main.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/main.py",
+      "source_sha256": "c1154bbad31204ebebe99028dcf27919ae94a12190ac2f1d8433d6d05e75216d",
+      "release_sha256": "c1154bbad31204ebebe99028dcf27919ae94a12190ac2f1d8433d6d05e75216d",
+      "identical": true
+    },
+    "baseline/sequence/sequence_baseline/model.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/model.py",
+      "source_sha256": "0bb43398809803711e3c3dca273249489d2dcf7dc546313a9d5273777762e3f8",
+      "release_sha256": "7e4d9fe0e5d2552095fd40f5cb6743a88478c363ebe1621c20c77a1654d2f177",
+      "identical": false
+    },
+    "baseline/sequence/sequence_baseline/train.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/train.py",
+      "source_sha256": "25365d1d7ca2e524880b421fc37692282501284678151ae9075d26c8e6d13208",
+      "release_sha256": "25365d1d7ca2e524880b421fc37692282501284678151ae9075d26c8e6d13208",
+      "identical": true
+    },
+    "baseline/sequence/sequence_baseline/utils.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/sequence/sequence_baseline/utils.py",
+      "source_sha256": "ee94ddcc8c521af610856786556252d912432d8ad9055fbdb49598dfc5fba2ab",
+      "release_sha256": "ee94ddcc8c521af610856786556252d912432d8ad9055fbdb49598dfc5fba2ab",
+      "identical": true
+    },
+    "baseline/structure/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "identical": true
+    },
+    "baseline/structure/structure_only/__init__.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/__init__.py",
+      "source_sha256": "506b34da29033c697f48daec96ddbee6be8ded953990c64129b40559375eff84",
+      "release_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "identical": false
+    },
+    "baseline/structure/structure_only/config.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/config.py",
+      "source_sha256": "bd16b0d4f39bc109b7e1690dbf75e7aca28a54d0b00b7197a99109a111cefb78",
+      "release_sha256": "939781cfedc35eec0cb6a7f59cedf811d7d235d4fb8067dcd2fd13254828df0f",
+      "identical": false
+    },
+    "baseline/structure/structure_only/data.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/data.py",
+      "source_sha256": "dc009be7b3abae6dd57136cdb7c190548c2ad20513537f9b786816b6e1dc8c29",
+      "release_sha256": "9bc98c04df48c10067c265d6848b2813310f819fb50bb58258753117c1c56e34",
+      "identical": false
+    },
+    "baseline/structure/structure_only/main.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/main.py",
+      "source_sha256": "a1ba29239aa337dc383f9b536c8d83ad01c9c6fe2ce6132d4954ec9377680729",
+      "release_sha256": "c758efdc0606922199b76d89668d12ef9b71358c8b2efd28aaac1259b4d262c6",
+      "identical": false
+    },
+    "baseline/structure/structure_only/model.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/model.py",
+      "source_sha256": "12dbed215d935f28ba71b322002ea9642856bca588730b315e825d68c3fbe7ff",
+      "release_sha256": "0ded359da1c15e766ff74e360de04dcd0bf79a15c561390f71a77eda03b7b60e",
+      "identical": false
+    },
+    "baseline/structure/structure_only/train.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/train.py",
+      "source_sha256": "71096a58b359f97aae8abda45f71dcb69feb5587788fe2098996c17a14426031",
+      "release_sha256": "71096a58b359f97aae8abda45f71dcb69feb5587788fe2098996c17a14426031",
+      "identical": true
+    },
+    "baseline/structure/structure_only/utils.py": {
+      "source": "before/full_sequence_experiment/revised/baseline/structure/structure_only/utils.py",
+      "source_sha256": "3930f5aeb485e05121935953455901713ae8bd4ee4fe02fd47bbdcbddff56f94",
+      "release_sha256": "3930f5aeb485e05121935953455901713ae8bd4ee4fe02fd47bbdcbddff56f94",
+      "identical": true
+    },
+    "manifests/baseline_manifest.json": {
+      "source": "before/full_sequence_experiment/revised/baseline_manifest.json",
+      "source_sha256": "45c73d4806f0b30da986c4629981428a7266bddb03e74462962034bb10d2c0c1",
+      "release_sha256": "e18d0db982b0d4aa0a5cd29d22be766042f7220d7cf0a24be6a7f4a88470e68d",
+      "identical": false
+    },
+    "features/full_protein.py": {
+      "source": "before/full_sequence_experiment/revised/full_protein.py",
+      "source_sha256": "715539e2f66cc879161109a73351f59b53c9c8d17bac3f790e0787e42aa3a03b",
+      "release_sha256": "715539e2f66cc879161109a73351f59b53c9c8d17bac3f790e0787e42aa3a03b",
+      "identical": true
+    },
+    "main.py": {
+      "source": "before/full_sequence_experiment/revised/main.py",
+      "source_sha256": "a4b1338423d9f81bc337a759b45a7f063fd31630fa54b6e316c3fba575f0ca63",
+      "release_sha256": "35c15153aa7926853621ad6da4e611b7a79e09cb412b3b84c5f654e95d567c33",
+      "identical": false
+    },
+    "run_all.sh": {
+      "source": "before/full_sequence_experiment/revised/run_all.sh",
+      "source_sha256": "86da9cf245de9b14e476854575315c333115c9043fd55f15822b8b09abe57e2b",
+      "release_sha256": "f434413688242c267f07eba589c4c825f259f48dad92aa62965c04340ccdde3e",
+      "identical": false
+    },
+    "scripts/smoke_models.py": {
+      "source": "before/full_sequence_experiment/revised/smoke_models.py",
+      "source_sha256": "e2bad92d84a185804cae7af5ed1a0d2918d48c8af0803f0bbd343c44df8aa021",
+      "release_sha256": "035eb9eb95967be94cf68de594e4a08f6b1825ce4e7ec14bce91c7092cef328a",
+      "identical": false
+    },
+    "tests/test_workflow.py": {
+      "source": "before/full_sequence_experiment/revised/tests/test_workflow.py",
+      "source_sha256": "538d0fbb611f1fe68e21a4949316bc257df5c2da9f3df5edc54f252d22d2ece4",
+      "release_sha256": "64a33880bb70b4cc946e66f6ca1a94a2a65a6ec19ba4524eac48e9c6479311bd",
+      "identical": false
+    },
+    "features/window.py": {
+      "source": "before/full_sequence_experiment/revised/window.py",
+      "source_sha256": "a9665c437233e219f83655235219d926dc933e233558e09beb69d50dbea96478",
+      "release_sha256": "bc39095b9cb424924418d62d51d57b17cc0e7ef3839350675782f2c0d9e88b6d",
+      "identical": false
+    }
+  },
+  "optional_modules": {
+    "conservative_selector": {
+      "path": "pu_bagging/conservative_selector",
+      "source_manifest": "pu_bagging/source_manifest.json",
+      "scientific_defaults": "Selection and model defaults retained; structure accessibility changed from ACC to RSA."
+    }
+  },
+  "added_rsa_files": {
+    "features/rsa_features.py": "a8546d295007972a9cb3a5d9f1dbce9a56f4ca21787c091849db7a9f66ff4eb9",
+    "scripts/convert_structure_rsa.py": "f45caba3ac790760b6b917c90011e545241b69a1bcba5c277ff6a577934d10b5",
+    "tests/test_rsa.py": "74fac45ff1267b5af895f881a1526d6416e6cd4964719c5ece31489b8885c386"
+  },
+  "relocations": {
+    "__init__.py": "features/__init__.py",
+    "full_protein.py": "features/full_protein.py",
+    "window.py": "features/window.py",
+    "rsa_features.py": "features/rsa_features.py",
+    "convert_structure_rsa.py": "scripts/convert_structure_rsa.py",
+    "smoke_models.py": "scripts/smoke_models.py",
+    "baseline_manifest.json": "manifests/baseline_manifest.json",
+    "release_manifest.json": "manifests/release_manifest.json"
+  },
+  "path_base": "All file keys are relative to the repository root, one directory above this manifest.",
+  "added_normalization_files": {
+    "features/graph_normalization.py": "aadfeaf8b988f035af63303eb00e1b831e0575390640fb5bd7c21d326e745824",
+    "tests/test_graph_normalization.py": "a1e6f2c5916e7539a7cd9b3abfafb55341fe1c99ec4a3110c495463afa1c91f1"
+  }
+}
